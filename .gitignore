@@ -1,11 +1,17 @@
-# PlatformIO build artifacts
 .pio/
-.vscode/
+build/
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.history/
+*.secret
 
-# Real WiFi credentials — never commit these.
-# Copy src/wifi_secrets.h.example to src/wifi_secrets.h and fill in locally.
-src/wifi_secrets.h
+# Real secret files — never commit (templates like *_example.h stay tracked)
+secrets.h
+wifi_secrets.h
+**/secrets.h
+**/wifi_secrets.h
 
-# OS cruft
-.DS_Store
-Thumbs.db
+# timestamped scratch backups left by earlier sessions -- git IS the backup
+*.bak-*
